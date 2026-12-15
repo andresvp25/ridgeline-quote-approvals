@@ -1,0 +1,11 @@
+{
+  "min_extraction_confidence": 0.85,
+  "max_stock_age_hours": 24,
+  "max_export_age_hours": 36,
+  "duplicate_window_hours": 24,
+  "approval_tiers": [
+    {"role": "vp_sales", "discount_over": 0.25},
+    {"role": "regional_manager", "discount_over": 0.15, "net_total_at_least": 25000},
+    {"role": "quote_specialist"}
+  ]
+}
